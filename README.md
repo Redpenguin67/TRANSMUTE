@@ -23,13 +23,12 @@ Indichi un programma Python, premi «Genera» ed esce il setup.exe per Windows: 
 - 🐧 **Da LMDE, senza Windows:** «Prepara Wine» installa una volta sola Python per Windows in un Wine dedicato; su Windows basta Python da python.org
 - 📄 **PDF anche su Windows:** se il programma stampa PDF con WeasyPrint, Transmute aggiunge da solo le librerie necessarie
 - ✔️ **Prova d'avvio:** prima di creare il setup l'eseguibile viene avviato in modo invisibile; se qualcosa non va si ferma e lo scrive nel log
-- 🪟 **Installatore completo:** in italiano, con logo e licenza, cartella in Programmi\Red-Penguin, menu Start con i manuali PDF, icona sul desktop e voce in «App installate»
 - 🧹 **Disinstallabile in tre modi:** dal Pannello di controllo, dal menu Start o rilanciando il setup.exe; i dati dell'utente restano
 - 🔐 **Impronte:** accanto al setup.exe il file SHA256SUMS.txt e il log completo
 
 ## Cosa serve
 
-LMDE 7, Debian 12/13 e derivate con il pacchetto .deb (porta con sé Wine e NSIS). Transmute produce setup per Windows, ma non ne ha uno suo: su Windows si avvia dai sorgenti con start.bat (Python 3.10 o successivo). I setup prodotti funzionano su Windows 10/11 a 64 bit.
+LMDE 7, Debian 12/13 e derivate con il pacchetto .deb (porta con sé Wine e NSIS). Transmute produce setup per Windows, ma non ne ha uno suo
 
 ## ⬇️ Scarica
 
