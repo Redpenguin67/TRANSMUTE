@@ -29,11 +29,6 @@
     {
       "nome": "rp-transmute_1.3.8_all.deb",
       "sha256": "1d24e51a5dc7b8ff8fb44062faa89e097d5d59989e3a6151e4befea42318b3df"
-    },
-    {
-      "nome": "Transmute-1.3.8-setup.exe",
-      "sha256": "7ae87ddd50916331308035635471a80ea99279239fad3dfcf4933c1515a198dd",
-      "windows": true
     }
   ],
   "pdf": [
@@ -47,7 +42,7 @@
   "gruppo": "software",
   "aggiornato": "2026-12-03",
   "linux": true,
-  "windows": true,
+  "windows": false,
   "deb": "https://github.com/Redpenguin67/TRANSMUTE/releases/download/v1.3.8/rp-transmute_1.3.8_all.deb",
-  "setup": "https://github.com/Redpenguin67/TRANSMUTE/releases/download/v1.3.8/Transmute-1.3.8-setup.exe"
+  "setup": ""
 }

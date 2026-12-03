@@ -4,7 +4,7 @@
 
 # Transmute
 
-![Versione](https://img.shields.io/badge/versione-1.3.8-c0392b) ![Sistemi](https://img.shields.io/badge/Linux_·_Windows-0078d4) ![Licenza](https://img.shields.io/badge/Licenza-MIT-blue)
+![Versione](https://img.shields.io/badge/versione-1.3.8-c0392b) ![Sistemi](https://img.shields.io/badge/Solo_Linux-2c3e50) ![Licenza](https://img.shields.io/badge/Licenza-MIT-blue)
 
 [![Scarica il .deb](https://img.shields.io/badge/⬇_Scarica-rp--transmute__1.3.8__all.deb-c0392b?style=for-the-badge&logo=debian&logoColor=white)](https://github.com/Redpenguin67/TRANSMUTE/releases/download/v1.3.8/rp-transmute_1.3.8_all.deb)
 
@@ -33,12 +33,11 @@ LMDE 7, Debian 12/13 e derivate con il pacchetto .deb (porta con sé Wine e NSIS
 
 ## ⬇️ Scarica
 
-Versione **1.3.8** · 🐧 Linux · 🪟 Windows (setup.exe)
+Versione **1.3.8** · 🐧 Solo Linux
 
 | File | Che cos'è |
 |---|---|
 | [`rp-transmute_1.3.8_all.deb`](https://github.com/Redpenguin67/TRANSMUTE/releases/download/v1.3.8/rp-transmute_1.3.8_all.deb) | 📦 Pacchetto per Linux |
-| [`Transmute-1.3.8-setup.exe`](https://github.com/Redpenguin67/TRANSMUTE/releases/download/v1.3.8/Transmute-1.3.8-setup.exe) | 🪟 Setup per Windows |
 | [`Transmute_v1.3.8_Scheda.pdf`](https://github.com/Redpenguin67/TRANSMUTE/releases/download/v1.3.8/Transmute_v1.3.8_Scheda.pdf) | 📄 Scheda |
 | [`Transmute_v1.3.8_Manuale_Operativo.pdf`](https://github.com/Redpenguin67/TRANSMUTE/releases/download/v1.3.8/Transmute_v1.3.8_Manuale_Operativo.pdf) | 📘 Manuale operativo |
 | [`Transmute_Credits.pdf`](https://github.com/Redpenguin67/TRANSMUTE/releases/download/v1.3.8/Transmute_Credits.pdf) | 🏷️ Credits |
@@ -57,25 +56,12 @@ Se la cartella è nella tua home, alla fine apt può scrivere «Lo scaricamento 
 
 ## 🪟 Windows
 
-Scarica [`Transmute-1.3.8-setup.exe`](https://github.com/Redpenguin67/TRANSMUTE/releases/download/v1.3.8/Transmute-1.3.8-setup.exe) e avvialo: installa il programma con il suo menu Start; si disinstalla dal Pannello di controllo. Provato su Windows 11.
-
-> [!IMPORTANT]
-> **Avviso dell'antivirus.** Alcuni motori antivirus possono segnalare il `setup.exe` o il programma installato
-> come sospetti. Sono **falsi positivi**: una reazione frequente ai programmi Python trasformati in eseguibile e
-> **non firmati digitalmente**. Confronta l'impronta SHA-256 qui sotto e guarda il referto pubblico di VirusTotal.
-
-| File | SHA-256 | VirusTotal |
-|---|---|---|
-| `Transmute-1.3.8-setup.exe` | `7ae87ddd50916331308035635471a80ea99279239fad3dfcf4933c1515a198dd` | [Referto](https://www.virustotal.com/gui/file/7ae87ddd50916331308035635471a80ea99279239fad3dfcf4933c1515a198dd) |
-
-- **PowerShell:** `Get-FileHash .\Transmute-1.3.8-setup.exe -Algorithm SHA256`
-- Al primo avvio Windows può mostrare *«Windows ha protetto il PC»* (SmartScreen) perché il file non è firmato: verificata l'impronta, scegli **Ulteriori informazioni → Esegui comunque**.
+**Transmute è solo per Linux:** non c'è un setup per Windows.
 
 ## 🔎 Impronte SHA-256
 
 ```
 1d24e51a5dc7b8ff8fb44062faa89e097d5d59989e3a6151e4befea42318b3df  rp-transmute_1.3.8_all.deb
-7ae87ddd50916331308035635471a80ea99279239fad3dfcf4933c1515a198dd  Transmute-1.3.8-setup.exe
 ```
 Su Linux: `sha256sum <nome del file>`. Ogni nuova versione ha impronte diverse: confronta sempre con questa pagina.
 
